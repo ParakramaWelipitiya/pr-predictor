@@ -1,0 +1,16 @@
+streamlit>=1.50
+requests
+pandas
+numpy
+pyarrow
+scikit-learn
+xgboost
+shap
+vaderSentiment
+scipy
+matplotlib
+optuna
+joblib
+# Optional (better sentiment, big download). Install later only if you want it:
+# torch
+# transformers

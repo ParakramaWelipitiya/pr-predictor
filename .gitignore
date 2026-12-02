@@ -1,2 +1,14 @@
-.env
 venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.token
+data/raw/
+data/processed/
+data/models/
+data/reports/
+predictions.csv
+.vscode/
+.DS_Store
+Thumbs.db
